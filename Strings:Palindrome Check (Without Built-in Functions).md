@@ -13,8 +13,25 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+```
+s = "Yoga"
+
+rev = s[::-1]
+
+print("Original string:", s)
+print("Reversed string:", rev)
+
+if s == rev:
+    print("The string is a palindrome")
+else:
+    print("The string is not a palindrome")
+```
 
 ## Output
 
+<img width="767" height="348" alt="image" src="https://github.com/user-attachments/assets/c26ec2ed-f845-4923-8b8f-0f1d8fcbbaaa" />
+
+
 ## Result
+
+Thus, the Python program to check whether the string "google" is a palindrome using string slicing was executed successfully and the output was verified.
